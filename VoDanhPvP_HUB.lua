@@ -1,7 +1,6 @@
--- GHI CHÚ (BẮT BUỘC): KHÔNG tự ý dịch chữ tiếng Anh sang tiếng Việt khi người dùng không yêu cầu.
--- Giữ NGUYÊN mọi tên tab / nhóm / nút / mô tả tiếng Anh như đang có; chỉ đổi chữ khi người dùng nói rõ cần đổi.
+
 loadstring(game:HttpGet('https://raw.githubusercontent.com/jajdjaj/Slowyyb/refs/heads/main/Slowyyb'))() -- link của owner, không quan tâm nó
--- VoDanhPvP HUB v8.3.0 (KILLAURA-SKY) | Bộ nạp: lõi nằm trong chuỗi, nạp bằng loadstring
+-- VoDanhPvP HUB 
 local _EXEC = [=====[
 -- v8.9.29 (CONFIDENCE-RELIABILITY): moi model co do tin cay = KHAU YEU NHAT cua 4 yeu to (du du lieu sach / on dinh / sai so tren mau MOI / chat luong du lieu skill) x he so drift x he so model cu; chua do sai so ngoai mau => toi da 50%; model chi duoc AP DUNG khi qua cong tin cay (co do tre bat/tat). Them Last Update, Rejection Count theo model, luu t/x/s. Hook template KHONG doi.
 -- v8.9.28 (DATA-QUALITY): moi mau hoc co TRANG THAI (accepted / flagged / rejected / excluded) + LY DO; phan loai ket qua hit / probable_hit / miss / unknown (HP client giam chi la probable_hit); bo loc trung lap, gia tri khong hop le, du lieu thieu, outlier (cach ly roi moi xac nhan doi che do). Hook template KHONG doi.
